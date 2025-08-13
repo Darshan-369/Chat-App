@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/chatify_flutter_firebase_chat_application-master/build" />
+      <excludeFolder url="file://$MODULE_DIR$/chatify_flutter_firebase_chat_application-master/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/chatify_flutter_firebase_chat_application-master/.dart_tool" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
